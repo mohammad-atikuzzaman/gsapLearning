@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: antiquewhite;
+  font-family: 'Courier New', Courier, monospace;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px) saturate(150%);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+menu {
+  display: flex;
+  align-items: center;
+  gap: 10rem;
+}
+ .logo{
+  font-size: 2rem;
+  font-weight: 600 ;
+  
+ }
+menu ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 2rem;
+}
+menu ul a {
+  text-decoration: none;
+}
+menu button{
+  background-color: burlywood;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0.3rem;
+  font-weight: 600;
+}
+
+main{
+  max-width: 1280px ;
+  margin: 0 auto;
+}
+.about{
+  justify-content: space-between;
+  min-height: 80vh;
+}
+.about img{
+  width: 400px;
+  border-radius: 50%;
+  border: 3px solid burlywood;
+  box-shadow: 0px 0px 5px 5px burlywood;
+}
+.about .details{
+  width: 600px;
+}
+.about div h2{
+  font-size: 3rem;
+}
+.about div h5{
+  font-size: 1.5rem;
+}
+.about div button{
+  background-color: burlywood;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0.3rem;
+  font-weight: 600;
+}
